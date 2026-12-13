@@ -19,3 +19,11 @@ th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertic
 pre{white-space:pre-wrap;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;font-size:12.5px;line-height:1.45;overflow-x:auto}
 section[lang]{display:none}
 section[lang].on{display:block}
+/* Teknik ayarlar veya JavaScript engeli yasal metinleri gizlememeli. */
+html[lang="tr"] section[lang="tr"]{display:block}
+main{overflow-wrap:anywhere}
+a{color:#a63622;text-underline-offset:.16em}
+section>table{display:block;max-width:100%;overflow-x:auto}
+th,td{min-width:9.5em}
+pre{overflow-wrap:anywhere}
+@media (max-width:440px){h1{font-size:24px}body{padding-top:16px}}
