@@ -27,3 +27,14 @@ section>table{display:block;max-width:100%;overflow-x:auto}
 th,td{min-width:9.5em}
 pre{overflow-wrap:anywhere}
 @media (max-width:440px){h1{font-size:24px}body{padding-top:16px}}
+/* Uzun lisans adreslerini satıra sığdır. Dar ekranda her veri grubunu
+   başlıklarıyla birlikte oku, tablo başlıklarını erişilebilir tut. */
+main{overflow-wrap:anywhere;min-width:0}
+@media(max-width:600px){
+  main table.veriler,main .veriler tbody,main .veriler tr,main .veriler td{display:block;width:100%}
+  main .veriler thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  main .veriler tr{border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:12px 0}
+  main .veriler td{font-size:14px;padding:6px 0}
+  main .veriler td:last-child{border:0}
+  main .veriler td::before{content:attr(data-baslik);display:block;font-weight:700}
+}
