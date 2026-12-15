@@ -1,5 +1,5 @@
 /* Bekçi Dede yasal sayfaları: Domat paleti, tek sütun, ekran okuyucuya uygun */
-:root{--cream:#fff8ec;--ink:#4a2e22;--ink-2:#7a5a4a;--accent:#ef4e3a;--leaf:#5aa845;--line:#eadfcd;color-scheme:light}
+:root{--cream:#fff8ec;--ink:#4a2e22;--ink-2:#7a5a4a;--accent:#a32e20;--leaf:#5aa845;--line:#eadfcd;color-scheme:light}
 *{box-sizing:border-box}
 body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;padding:24px max(16px,env(safe-area-inset-left,0px)) 48px max(16px,env(safe-area-inset-right,0px))}
 main{max-width:720px;margin:0 auto}
@@ -10,7 +10,7 @@ p,li{max-width:68ch}
 a{color:var(--accent)}
 .meta{color:var(--ink-2);font-size:14px}
 .langs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
-.langs a{padding:4px 12px;border-radius:999px;border:2px solid var(--line);text-decoration:none;color:var(--ink-2);font-weight:700;font-size:14px}
+.langs a{display:inline-flex;align-items:center;min-height:44px;padding:4px 12px;border-radius:999px;border:2px solid var(--line);text-decoration:none;color:var(--ink-2);font-weight:700;font-size:14px}
 .langs a[aria-current="true"]{border-color:var(--accent);color:var(--accent)}
 .fill{background:#ffe9a8;border-radius:4px;padding:0 4px}
 table{border-collapse:collapse;width:100%;font-size:14px}
@@ -19,14 +19,7 @@ th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertic
 pre{white-space:pre-wrap;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;font-size:12.5px;line-height:1.45;overflow-x:auto}
 section[lang]{display:none}
 section[lang].on{display:block}
-/* Teknik ayarlar veya JavaScript engeli yasal metinleri gizlememeli. */
-html[lang="tr"] section[lang="tr"]{display:block}
-main{overflow-wrap:anywhere}
-a{color:#a63622;text-underline-offset:.16em}
-section>table{display:block;max-width:100%;overflow-x:auto}
-th,td{min-width:9.5em}
-pre{overflow-wrap:anywhere}
-@media (max-width:440px){h1{font-size:24px}body{padding-top:16px}}
+
 /* Uzun lisans adreslerini satıra sığdır. Dar ekranda her veri grubunu
    başlıklarıyla birlikte oku, tablo başlıklarını erişilebilir tut. */
 main{overflow-wrap:anywhere;min-width:0}
